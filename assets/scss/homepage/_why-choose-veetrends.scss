@@ -1,0 +1,73 @@
+.why-choose-veetrends {
+  background-image: url("../img/homepage/why-choose-bg.png");
+  background-repeat: no-repeat;
+  background-position: top 30px left;
+  padding: 50px 40px;
+  @media (max-width: 767px) {
+    padding: 50px 0;
+  }
+
+  .text-cont {
+    h2 {
+      font-family: "Poppins";
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 32px;
+      color: #2B2B2B;
+    }
+
+    p {
+      font-family: "Poppins";
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 30px;
+      color: #363636;
+    }
+
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+
+      li {
+        display: flex;
+        justify-content: space-between;
+        border: 2px solid #FE4701;
+        border-radius: 8px;
+        max-width: 465px;
+        margin-bottom: 10px;
+        align-items: center;
+        padding: 8px 19px 8px 10px;
+        
+        @media (max-width: 991px) {
+          padding: 10PX;
+        }
+
+        .left {
+          h3 {
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 14px;
+            color: #333333;
+          }
+
+          p {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 14px;
+            color: #333333;
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+
+  .img-cont {
+    img {
+      &:nth-child(1) {
+        margin-bottom: 22px;
+      }
+    }
+  }
+}

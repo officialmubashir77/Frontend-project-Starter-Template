@@ -1,0 +1,262 @@
+header {
+  .navbar-toggler {
+    &:focus {
+      box-shadow: none;
+    }
+  }
+
+  .topbar {
+    text-align: center;
+    background: #BC2F26;
+    padding: 7px;
+
+    p {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 16px;
+      color: #fff;
+      margin-bottom: 0;
+      text-transform: uppercase;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 3px;
+      @media (max-width: 575px) {
+        flex-wrap: wrap;
+      }
+
+      span {
+        color: #F6FF00;
+      }
+    }
+  }
+
+  .shipping-on-orders {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding: 7px 15px;
+    margin: 0;
+    background: #F2F2F2;
+    @media (max-width: 575px) {
+      display: block;
+      text-align: center;
+    }
+
+    li {
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 13px;
+      color: #222C67;
+      @media (max-width: 575px) {
+        &:nth-child(1) {
+          margin-bottom: 10px;
+        }
+      }
+    }
+  }
+
+
+  .input-group {
+    border: 2px solid #595959;
+    border-radius: 6px;
+    padding: 10px 10px;
+    @media (max-width: 991px) {
+      margin-bottom: 20px;
+    }
+
+    .input-group-text {
+      background: transparent;
+      border: 0;
+      padding: 0 15px 0 0;
+    }
+
+    .form-control {
+      border: 0;
+      padding: 0;
+      color: #333333;
+
+      &::placeholder {
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 12px;
+        color: #333333;
+      }
+
+      &:focus {
+        box-shadow: none;
+      }
+    }
+  }
+
+  .search-input {
+    .input-group-text {
+      padding: 0;
+    }
+
+    .form-control {
+      &::placeholder {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 22px;
+        color: #777777;
+      }
+    }
+  }
+
+  .account-list {
+    display: flex;
+    column-gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    @media (max-width: 991px) {
+      position: absolute;
+      right: 20px;
+      bottom: -60px;
+      z-index: 99;
+    }
+
+    li {
+
+      span {
+        display: block;
+        text-align: center;
+      }
+
+      a {
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 20px;
+        color: #000B1E;
+      }
+
+      .dropdown {
+        .dropdown-toggle {
+          font-size: 12px;
+          font-weight: 400;
+          line-height: 20px;
+          color: #000B1E;
+
+          &:focus {
+            box-shadow: none;
+          }
+        }
+      }
+    }
+  }
+
+  .navbar {
+    background: #05946C;
+    @media (max-width: 991px) {
+      background: transparent;
+    }
+
+    .navbar-nav {
+      @media (max-width: 991px) {
+        background: #05946C;
+        position: absolute;
+        left: 0;
+        right: 0;
+        z-index: 9;
+      }
+
+      .nav-item {
+        position: relative;
+
+        &:after {
+          content: '';
+          width: 1px;
+          height: 100%;
+          background: #003E2C;
+          position: absolute;
+          top: 0;
+        }
+
+        &:nth-child(1) {
+          &:after {
+            display: none;
+          }
+        }
+
+        .nav-link {
+          text-decoration: none;
+          font-family: "Poppins";
+          font-size: 15px;
+          font-weight: 600;
+          line-height: 15px;
+          color: #FFFFFF;
+          text-transform: uppercase;
+          padding: 15px 20px;
+          @media (max-width: 1199px) {
+            font-size: 12px;
+            padding: 18px 22px;
+          }
+        }
+      }
+    }
+  }
+
+  .site-logo {
+    @media (max-width: 991px) {
+      margin: 0 0 20px 30px;
+    }
+  }
+
+  //side menu css start
+
+  #sidebar {
+    background: #BC2F26;
+    width: 200px;
+    height: 100%;
+    display: block;
+    position: absolute;
+    left: -200px;
+    top: 0;
+    transition: left 0.3s linear;
+    padding: 20px;
+    z-index: 999;
+
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+
+      li {
+        margin-bottom: 10px;
+
+        a {
+          text-decoration: none;
+          font-family: "Poppins";
+          font-size: 15px;
+          font-weight: 600;
+          line-height: 15px;
+          color: #fff;
+        }
+      }
+    }
+  }
+
+  #sidebar.visible {
+    left: 0;
+    transition: left 0.3s linear;
+  }
+
+
+  #sidebar-btn {
+    display: inline-block;
+    vertical-align: middle;
+    cursor: pointer;
+    position: absolute;
+    top: 108px;
+    z-index: 99;
+    right: -40px;
+
+    @media (max-width: 575px) {
+      top: 128px;
+    }
+  }
+
+  //side menu css end
+}

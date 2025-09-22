@@ -1,0 +1,60 @@
+.featured-brands {
+  border-top: 1px solid #EEEEEE;
+
+  .text-cont {
+    text-align: center;
+    padding: 35px 0 10px;
+    border-bottom: 1px solid #CCCCCC;
+    margin-bottom: 10px;
+
+    h2 {
+      font-family: "Poppins";
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 34px;
+      color: #2B2B2B;
+    }
+  }
+
+  .img-cont {
+    text-align: center;
+  }
+
+  .brand-logos {
+    .brandlogos-slider {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+
+      .owl-stage-outer {
+        .owl-stage {
+          @media (max-width: 991px) {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+          }
+        }
+      }
+
+      .item {
+        .img-cont {
+          width: 100%;
+          object-fit: contain;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          @media (max-width: 991px) {
+            aspect-ratio: 5 / 2;
+          }
+        }
+      }
+
+      .owl-item {
+        img {
+          width:auto;
+        }
+      }
+    }
+  }
+}

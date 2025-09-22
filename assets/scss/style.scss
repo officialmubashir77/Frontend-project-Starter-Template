@@ -1,0 +1,25 @@
+//  Plugins Css
+@import "plugins/bootstrap";
+@import "plugins/owl.carousel";
+@import "plugins/owl.theme.default";
+@import "plugins/swiper.min";
+//@import "plugins/easyzoom";
+
+//  Default Css
+@import "base/default";
+@import "base/header";
+@import "base/footer";
+@import "base/mega-menu";
+@import "base/poppins";
+
+// Home Page
+@import "homepage/banner";
+@import "homepage/featured-stores";
+@import "homepage/top-selling";
+@import "homepage/shop-sportswear";
+@import "homepage/featured-brands";
+@import "homepage/why-choose-veetrends";
+
+
+
+

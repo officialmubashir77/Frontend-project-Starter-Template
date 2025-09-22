@@ -1,0 +1,59 @@
+body {
+  font-family: 'Open Sans';
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.ml-0 {
+  margin-left: 0 !important;;
+}
+
+.mr-0 {
+  margin-right: 0 !important;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+
+.breadcrumbs {
+  display: flex;
+  list-style: none;
+  padding: 22px 40px;
+  margin: 0;
+  gap: 30px;
+  @media (max-width: 767px) {
+    padding: 22px 0;
+  }
+
+  li {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 12px;
+    color: #202020;
+
+    a {
+      text-decoration: none;
+      color: #202020;
+      position: relative;
+
+      &:after {
+        content: url('data:image/svg+xml,<svg width="7" height="7" viewBox="0 0 7 7" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0.392517 5.5625L4.68744 3.76953L0.392517 1.75391V0.617188L6.11713 3.46484V4.16211L0.392517 6.69336V5.5625Z" fill="%23E25F09"/></svg>');
+        position: absolute;
+        right: -19px;
+      }
+    }
+  }
+}
+

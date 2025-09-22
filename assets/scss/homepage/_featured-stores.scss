@@ -1,0 +1,84 @@
+.featured-stores {
+  padding: 22px 0 0;
+
+  .text-cont {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 40px 25px;
+    border-bottom: 1px solid #CCCCCC;
+    padding-bottom: 10px;
+    @media (max-width: 767px) {
+      margin: 0 0 25px;
+    }
+    @media (max-width: 575px) {
+      display: block;
+    }
+
+    h2 {
+      font-size: 25px;
+      font-weight: 700;
+      line-height: 25px;
+      color: #2B2B2B;
+      margin-bottom: 0;
+    }
+
+    a {
+      text-decoration: none;
+      border: 2px solid #001D87;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 12px;
+      color: #001D87;
+      padding: 0 17px;
+      display: flex;
+      align-items: center;
+      @media (max-width: 575px) {
+        display: inline-block;
+        padding: 8px 17px;
+        margin-top: 15px;
+      }
+    }
+  }
+
+  .featured-stores-slider {
+    .owl-item {
+      img {
+        width: auto;
+        margin: auto;
+      }
+    }
+
+    .text-content {
+      text-align: center;
+      margin-top: 20px;
+
+      a {
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 20px;
+        color: #2B2B2B;
+      }
+    }
+
+    .owl-nav {
+      button {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        height: fit-content;
+        margin: auto;
+        &:hover{
+          background: transparent;
+        }
+      }
+      .owl-prev{
+        left: 25px;
+      }
+      .owl-next{
+        right: 25px;
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+.shop-sportswear {
+  padding: 20px 0 30px;
+  border-top: 1px solid #EEEEEE;
+
+  .text-cont {
+    margin-bottom: 18px;
+
+    h2 {
+      font-family: "Poppins";
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 34px;
+      color: #2B2B2B;
+    }
+  } 
+
+  .card {
+    border: 0;
+    background: #F9F8F2;
+    border-radius: 12px;
+    border-bottom: 6px solid #FE4701;
+    text-align: center;
+    padding: 15px 15px 20px;
+    height: 100%;
+    margin-bottom: 20px;
+
+    .img-content {
+      margin-bottom: 25px;
+    }
+
+    .text-content {
+      a {
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 20px;
+        color: #333333;
+      }
+    }
+  }
+
+  .sportswear-slider {
+    .owl-nav {
+      button {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        height: fit-content;
+        margin: auto;
+      }
+
+      .owl-prev {
+        left: 0;
+      }
+
+      .owl-next {
+        right: 0;
+      }
+    }
+  }
+}
